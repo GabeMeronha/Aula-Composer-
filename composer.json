@@ -1,0 +1,19 @@
+{
+    "name": "gabrielvicente/jersey-world",
+    "description": "Projeto da aula de Programação Para Internet do curso de GTI da FATEC Jaú",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app//"
+        }
+    },
+    "authors": [
+        {
+            "name": "Gabriel Meronha Vicente",
+            "email": "gabriel.vicente6@fatec.sp.gov.br"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
